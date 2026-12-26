@@ -10,4 +10,17 @@ This business card would open up to my portfolio that I will make maybe soon. I 
 
 
 BOM:
-$2.00
+PCB Price- $14.90 
+Engineering fee: $4.00
+Via Covering: $0.00
+Board: $10.90
+Economic PCBA Price- $17.50 
+Setup Fee: $8.24
+Stencil: $1.55
+Panel: $0.00
+Large Size:$0.00
+Components(4 items): $1.42
+Extended components fee: $6.18
+SMT Assembly - $0.11
+
+Total: $32.40
